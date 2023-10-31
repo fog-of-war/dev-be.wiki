@@ -1,4 +1,4 @@
-```
+```sh
 export ENVIRONMENT=production
 export DATABASE_URL=YOUR_DATABASE_URL
 export GOOGLE_OAUTH_ID=YOUR_GOOGLE_OAUTH_ID
